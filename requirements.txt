@@ -1,0 +1,27 @@
+# ML Stock Screener — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# Data
+yfinance>=0.2.36
+pandas>=2.0.0
+numpy>=1.26.0
+
+# Machine Learning (Phase 3)
+scikit-learn>=1.4.0
+xgboost>=2.0.0
+lightgbm>=4.0.0
+
+# Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.18.0
+
+# Dashboard (Phase 4)
+streamlit>=1.30.0
+
+# Utilities
+tqdm>=4.66.0
+
+# Dev / Testing
+pytest>=8.0.0
+jupyter>=1.0.0
